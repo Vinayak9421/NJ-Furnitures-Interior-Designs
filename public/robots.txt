@@ -1,0 +1,27 @@
+# NJ Furniture - Search, Answer Engine (AEO) & Generative Engine (GEO) Crawl Policy
+User-agent: *
+Allow: /
+Disallow: /_next/static/media/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+Sitemap: https://njfurniture.in/sitemap.xml

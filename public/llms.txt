@@ -1,0 +1,48 @@
+# NJ Furniture
+
+> We build memories. Handmade & customisable for your preference. Renovating homes to remember.
+
+## Showroom Address & Navigation
+- Address: Shop No. 01, Opp. Vispute College, Podi, Sector 16, New Panvel East, Panvel, Navi Mumbai, Maharashtra 410206
+- Google Maps Navigation: https://share.google/s0xYDDqzEMBgNDJ8G
+
+## Brand Summary
+NJ Furniture is an Indian custom furniture atelier and turnkey home interior studio specializing in two clear offerings:
+1. **Readymade Hand-Carved Wooden Pooja Mandirs** — Crafted from seasoned solid teak wood with peacock shikhara carving, dual prasad drawers, brass fittings, and 3000K backlit sanctum lighting. Ready for immediate dispatch.
+2. **100% Handmade & Customisable Furniture & Home Interiors** — Every sofa, sofa-cum-bed, deewan, bedstead, dining table, modular kitchen, sliding wardrobe, and fluted TV wall panel is made to order to match exact room dimensions, fabrics, and timber finishes.
+
+## Verified Track Record
+- **Furniture Built:** 890+
+- **Happy Clients:** 5,232
+- **Homes Renovated:** 43
+- **Warranty:** Up to 15-Year Structural Joinery Warranty
+- **Timber Standard:** 100% FSC-certified kiln-dried hardwood & zero-VOC plant wax finishes
+
+## Key URLs & Hubs
+- Home Showcase: https://njfurniture.in/
+- Category Hubs:
+  - https://njfurniture.in/collections/sofas
+  - https://njfurniture.in/collections/readymade-mandirs
+  - https://njfurniture.in/collections/modular-kitchens
+  - https://njfurniture.in/collections/custom-wardrobes
+  - https://njfurniture.in/collections/tv-units-wall-decor
+  - https://njfurniture.in/collections/dining-tables-beds
+- Completed Real Installations (47 unique project URLs): https://njfurniture.in/projects/<project-id>
+- Signature Furniture Specs (11 product URLs): https://njfurniture.in/products/<product-id>
+- Service Locations:
+  - https://njfurniture.in/locations/mumbai
+  - https://njfurniture.in/locations/navi-mumbai
+  - https://njfurniture.in/locations/thane
+  - https://njfurniture.in/locations/pune
+  - https://njfurniture.in/locations/panvel
+  - https://njfurniture.in/locations/mira-bhayandar
+- Buyer & Material Guides:
+  - https://njfurniture.in/guides/readymade-mandir-vs-custom-furniture
+  - https://njfurniture.in/guides/sofa-cum-bed-buying-guide-indian-homes
+  - https://njfurniture.in/guides/modular-kitchen-acrylic-vs-laminate-guide
+  - https://njfurniture.in/guides/seasoned-teak-and-american-walnut-wood-guide
+  - https://njfurniture.in/guides/fluted-tv-unit-and-wall-paneling-ideas
+  - https://njfurniture.in/guides/how-to-measure-room-for-l-shape-sofa-and-wardrobe
+
+## Sitemap
+- https://njfurniture.in/sitemap.xml

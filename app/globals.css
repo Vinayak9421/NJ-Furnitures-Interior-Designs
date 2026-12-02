@@ -1,0 +1,202 @@
+@import "tailwindcss";
+
+:root {
+  --background: #faf9f6;
+  --foreground: #1b1c1a;
+  --surface: #faf9f6;
+  --surface-container: #efeeeb;
+  --surface-container-high: #e9e8e5;
+  --surface-container-low: #f4f3f0;
+  --surface-dim: #dbdad7;
+  --on-surface: #1b1c1a;
+  --on-surface-variant: #4c4546;
+  --primary: #000000;
+  --secondary: #635e51;
+  --border-hairline: #b9b2a2;
+}
+
+@theme inline {
+  --color-surface: #faf9f6;
+  --color-surface-dim: #dbdad7;
+  --color-surface-bright: #faf9f6;
+  --color-surface-lowest: #ffffff;
+  --color-surface-low: #f4f3f0;
+  --color-surface-container: #efeeeb;
+  --color-surface-high: #e9e8e5;
+  --color-surface-highest: #e3e2df;
+
+  --color-on-surface: #1b1c1a;
+  --color-on-surface-variant: #4c4546;
+
+  --color-primary: #000000;
+  --color-primary-container: #1b1b1b;
+  --color-primary-fixed: #e2e2e2;
+
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #848484;
+  --color-on-primary-fixed: #1b1b1b;
+
+  --color-secondary: #635e51;
+  --color-secondary-container: #e7dfce;
+  --color-secondary-fixed: #eae2d1;
+  --color-secondary-fixed-dim: #cdc6b5;
+
+  --color-outline: #7e7576;
+  --color-outline-variant: #cfc4c5;
+  --color-outline-hairline: #b9b2a2;
+
+  --color-walnut-light: #5a4332;
+  --color-walnut: #3d2817;
+  --color-walnut-dark: #25180e;
+
+  --color-brass-light: #d8be98;
+  --color-brass: #c8a97e;
+  --color-brass-dark: #a6885c;
+
+  --spacing-margin: 1.25rem;
+  --spacing-margin-tablet: 3rem;
+  --spacing-margin-desktop: 5rem;
+  --spacing-gutter: 1.5rem;
+  --spacing-gutter-desktop: 2rem;
+  --spacing-space-xs: 0.5rem;
+  --spacing-space-sm: 0.75rem;
+  --spacing-space-md: 1.25rem;
+  --spacing-space-lg: 2rem;
+  --spacing-space-xl: 3.5rem;
+  --spacing-space-2xl: 7.5rem;
+
+  --font-sans: var(--font-sans), "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-outfit: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --font-serif: var(--font-serif), "Playfair Display", Georgia, serif;
+}
+
+/* Custom Selection */
+::selection {
+  background-color: #78350f; /* amber-900 */
+  color: #f5f5f4; /* stone-100 */
+}
+
+::-moz-selection {
+  background-color: #78350f;
+  color: #f5f5f4;
+}
+
+/* Hide Scrollbar for seamless Scrollytelling */
+html, body {
+  background-color: #faf9f6;
+  color: #1b1c1a;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+html, body, * {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
+
+/* Glassmorphism panel */
+.glass-panel {
+  background: rgba(250, 249, 246, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(185, 178, 162, 0.35);
+}
+
+/* Shiny Textbox & Golden Metallic Box Shimmer */
+@keyframes shimmerSweep {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  55%, 100% {
+    transform: translateX(240%) skewX(-22deg);
+  }
+}
+
+.shiny-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.shiny-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.65) 50%,
+    transparent 100%
+  );
+  animation: shimmerSweep 2.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.golden-shiny-box {
+  background: linear-gradient(
+    135deg,
+    #b68938 0%,
+    #f6e29c 28%,
+    #d4a84f 52%,
+    #fff3c4 76%,
+    #aa771c 100%
+  );
+  background-size: 200% 200%;
+  box-shadow:
+    0 10px 35px -5px rgba(212, 168, 79, 0.65),
+    0 0 22px rgba(252, 246, 186, 0.45),
+    inset 0 1px 1px rgba(255, 255, 255, 0.85);
+}
+
+/* 3D Hologram Scanline & Grid */
+@keyframes holoScanMove {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100%);
+  }
+}
+
+.holo-scanline::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    to bottom,
+    transparent 0px,
+    transparent 3px,
+    rgba(200, 169, 126, 0.05) 4px
+  );
+  pointer-events: none;
+  z-index: 2;
+}
+
+.holo-scanline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 36%;
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    rgba(216, 190, 152, 0.16),
+    transparent
+  );
+  animation: holoScanMove 4.5s linear infinite;
+  pointer-events: none;
+  z-index: 3;
+}

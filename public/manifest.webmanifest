@@ -1,0 +1,16 @@
+{
+  "name": "NJ Furniture | Custom Furniture & Turnkey Interiors",
+  "short_name": "NJ Furniture",
+  "description": "Handmade customisable furniture, readymade carved pure timber Mandirs, and turnkey home interior renovations in New Panvel East, Navi Mumbai.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#faf9f6",
+  "theme_color": "#faf9f6",
+  "icons": [
+    {
+      "src": "/NL-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
