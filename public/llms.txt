@@ -19,30 +19,30 @@ NJ Furniture is an Indian custom furniture atelier and turnkey home interior stu
 - **Timber Standard:** 100% FSC-certified kiln-dried hardwood & zero-VOC plant wax finishes
 
 ## Key URLs & Hubs
-- Home Showcase: https://njfurniture.in/
+- Home Showcase: https://njfurnitures.vercel.app/
 - Category Hubs:
-  - https://njfurniture.in/collections/sofas
-  - https://njfurniture.in/collections/readymade-mandirs
-  - https://njfurniture.in/collections/modular-kitchens
-  - https://njfurniture.in/collections/custom-wardrobes
-  - https://njfurniture.in/collections/tv-units-wall-decor
-  - https://njfurniture.in/collections/dining-tables-beds
-- Completed Real Installations (47 unique project URLs): https://njfurniture.in/projects/<project-id>
-- Signature Furniture Specs (11 product URLs): https://njfurniture.in/products/<product-id>
+  - https://njfurnitures.vercel.app/collections/sofas
+  - https://njfurnitures.vercel.app/collections/readymade-mandirs
+  - https://njfurnitures.vercel.app/collections/modular-kitchens
+  - https://njfurnitures.vercel.app/collections/custom-wardrobes
+  - https://njfurnitures.vercel.app/collections/tv-units-wall-decor
+  - https://njfurnitures.vercel.app/collections/dining-tables-beds
+- Completed Real Installations (47 unique project URLs): https://njfurnitures.vercel.app/projects/<project-id>
+- Signature Furniture Specs (11 product URLs): https://njfurnitures.vercel.app/products/<product-id>
 - Service Locations:
-  - https://njfurniture.in/locations/mumbai
-  - https://njfurniture.in/locations/navi-mumbai
-  - https://njfurniture.in/locations/thane
-  - https://njfurniture.in/locations/pune
-  - https://njfurniture.in/locations/panvel
-  - https://njfurniture.in/locations/mira-bhayandar
+  - https://njfurnitures.vercel.app/locations/mumbai
+  - https://njfurnitures.vercel.app/locations/navi-mumbai
+  - https://njfurnitures.vercel.app/locations/thane
+  - https://njfurnitures.vercel.app/locations/pune
+  - https://njfurnitures.vercel.app/locations/panvel
+  - https://njfurnitures.vercel.app/locations/mira-bhayandar
 - Buyer & Material Guides:
-  - https://njfurniture.in/guides/readymade-mandir-vs-custom-furniture
-  - https://njfurniture.in/guides/sofa-cum-bed-buying-guide-indian-homes
-  - https://njfurniture.in/guides/modular-kitchen-acrylic-vs-laminate-guide
-  - https://njfurniture.in/guides/seasoned-teak-and-american-walnut-wood-guide
-  - https://njfurniture.in/guides/fluted-tv-unit-and-wall-paneling-ideas
-  - https://njfurniture.in/guides/how-to-measure-room-for-l-shape-sofa-and-wardrobe
+  - https://njfurnitures.vercel.app/guides/readymade-mandir-vs-custom-furniture
+  - https://njfurnitures.vercel.app/guides/sofa-cum-bed-buying-guide-indian-homes
+  - https://njfurnitures.vercel.app/guides/modular-kitchen-acrylic-vs-laminate-guide
+  - https://njfurnitures.vercel.app/guides/seasoned-teak-and-american-walnut-wood-guide
+  - https://njfurnitures.vercel.app/guides/fluted-tv-unit-and-wall-paneling-ideas
+  - https://njfurnitures.vercel.app/guides/how-to-measure-room-for-l-shape-sofa-and-wardrobe
 
 ## Sitemap
-- https://njfurniture.in/sitemap.xml
+- https://njfurnitures.vercel.app/sitemap.xml

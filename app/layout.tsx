@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Plus_Jakarta_Sans, Outfit, Playfair_Display } from "next/font/google";
 import { SeoJsonLd } from "@/components/SeoJsonLd";
+import { SITE_URL } from "@/data/showroom";
 import "./globals.css";
+
+const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim();
+const GOOGLE_SITE_VERIFICATION =
+  process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION?.trim();
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -22,10 +28,17 @@ const playfairDisplay = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://njfurniture.in"),
+  metadataBase: new URL(SITE_URL),
   alternates: {
     canonical: "/",
   },
+  ...(GOOGLE_SITE_VERIFICATION
+    ? {
+        verification: {
+          google: GOOGLE_SITE_VERIFICATION,
+        },
+      }
+    : {}),
   title: {
     default: "NJ Furniture | Handcrafted Custom Furniture, Readymade Mandirs & Turnkey Interiors",
     template: "%s | NJ Furniture",
@@ -70,7 +83,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://njfurniture.in/",
+    url: `${SITE_URL}/`,
     siteName: "NJ Furniture",
     title: "NJ Furniture | We Build Memories — Custom Furniture & Readymade Mandirs",
     description:
@@ -110,6 +123,20 @@ export default function RootLayout({
       className={`${plusJakartaSans.variable} ${outfit.variable} ${playfairDisplay.variable} scroll-smooth`}
     >
       <body className="bg-surface text-on-surface font-sans antialiased min-h-screen relative selection:bg-amber-900 selection:text-stone-100">
+        {GA_MEASUREMENT_ID ? (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`}
+              strategy="afterInteractive"
+            />
+            <Script id="google-analytics-ga4" strategy="afterInteractive">
+              {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_MEASUREMENT_ID}', { page_path: window.location.pathname });`}
+            </Script>
+          </>
+        ) : null}
         <SeoJsonLd />
         {children}
       </body>

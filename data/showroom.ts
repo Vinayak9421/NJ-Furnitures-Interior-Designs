@@ -1,3 +1,7 @@
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL || "https://njfurnitures.vercel.app"
+).replace(/\/+$/, "");
+
 export const SHOWROOM_ADDRESS =
   "Shop No. 01, Opp. Vispute College, Podi, Sector 16, New Panvel East, Panvel, Navi Mumbai, Maharashtra 410206";
 

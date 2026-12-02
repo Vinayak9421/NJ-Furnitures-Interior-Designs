@@ -2,10 +2,9 @@ import type { MetadataRoute } from "next";
 import { completedProjects } from "@/data/completedProjects";
 import { newArrivals, allProducts } from "@/data/furniture";
 import { collectionHubs, locationHubs, guideArticles } from "@/data/seoRoutes";
+import { SITE_URL } from "@/data/showroom";
 
 export const dynamic = "force-static";
-
-const SITE_URL = "https://njfurniture.in";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date("2026-12-02T00:00:00Z");

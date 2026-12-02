@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { BookOpen, Clock, ArrowRight } from "lucide-react";
 import { SubpageShell } from "@/components/SubpageShell";
 import { guideArticles, collectionHubs } from "@/data/seoRoutes";
+import { SITE_URL } from "@/data/showroom";
 
 export const dynamicParams = false;
 
@@ -31,7 +32,7 @@ export async function generateMetadata({
       type: "article",
       title: `${article.title} | NJ Furniture Journal`,
       description: article.summary,
-      url: `https://njfurniture.in/guides/${article.slug}`,
+      url: `${SITE_URL}/guides/${article.slug}`,
     },
   };
 }
@@ -62,10 +63,10 @@ export default async function GuideArticlePage({
       name: "NJ Furniture",
       logo: {
         "@type": "ImageObject",
-        url: "https://njfurniture.in/NL-logo.png",
+        url: `${SITE_URL}/NL-logo.png`,
       },
     },
-    mainEntityOfPage: `https://njfurniture.in/guides/${article.slug}`,
+    mainEntityOfPage: `${SITE_URL}/guides/${article.slug}`,
   };
 
   return (

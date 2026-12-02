@@ -24,4 +24,4 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
-Sitemap: https://njfurniture.in/sitemap.xml
+Sitemap: https://njfurnitures.vercel.app/sitemap.xml

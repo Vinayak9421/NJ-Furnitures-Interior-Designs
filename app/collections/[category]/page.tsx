@@ -7,6 +7,7 @@ import { SubpageShell } from "@/components/SubpageShell";
 import { collectionHubs } from "@/data/seoRoutes";
 import { completedProjects } from "@/data/completedProjects";
 import { newArrivals, allProducts } from "@/data/furniture";
+import { SITE_URL } from "@/data/showroom";
 
 export const dynamicParams = false;
 
@@ -33,7 +34,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${hub.title} | NJ Furniture`,
       description: hub.description,
-      url: `https://njfurniture.in/collections/${hub.slug}`,
+      url: `${SITE_URL}/collections/${hub.slug}`,
     },
   };
 }

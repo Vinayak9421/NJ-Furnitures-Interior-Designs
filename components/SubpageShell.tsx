@@ -4,6 +4,7 @@ import { ChevronRight } from "lucide-react";
 import { Navbar } from "@/components/Navbar";
 import { ShowroomLocationSection } from "@/components/ShowroomLocationSection";
 import { Footer } from "@/components/Footer";
+import { SITE_URL } from "@/data/showroom";
 
 export interface BreadcrumbItem {
   label: string;
@@ -14,8 +15,6 @@ interface SubpageShellProps {
   breadcrumbs: BreadcrumbItem[];
   children: React.ReactNode;
 }
-
-const SITE_URL = "https://njfurniture.in";
 
 export const SubpageShell: React.FC<SubpageShellProps> = ({
   breadcrumbs,

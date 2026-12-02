@@ -6,6 +6,7 @@ import { Sparkles, ShieldCheck, Ruler, ArrowRight, Layers } from "lucide-react";
 import { SubpageShell } from "@/components/SubpageShell";
 import { completedProjects } from "@/data/completedProjects";
 import { collectionHubs } from "@/data/seoRoutes";
+import { SITE_URL } from "@/data/showroom";
 
 export const dynamicParams = false;
 
@@ -69,7 +70,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${project.title} | NJ Furniture Completed Projects`,
       description,
-      url: `https://njfurniture.in/projects/${project.id}`,
+      url: `${SITE_URL}/projects/${project.id}`,
       images: [
         {
           url: project.image,
@@ -102,13 +103,13 @@ export default async function CompletedProjectDetailPage({
     "@type": "CreativeWork",
     name: `${project.title} — ${project.categoryLabel}`,
     description: narrative,
-    image: `https://njfurniture.in${project.image}`,
+    image: `${SITE_URL}${project.image}`,
     creator: {
       "@type": "Organization",
       name: "NJ Furniture",
     },
     genre: project.categoryLabel,
-    url: `https://njfurniture.in/projects/${project.id}`,
+    url: `${SITE_URL}/projects/${project.id}`,
   };
 
   return (

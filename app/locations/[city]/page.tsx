@@ -6,6 +6,7 @@ import { MapPin, Clock, Ruler, CheckCircle2, ArrowRight } from "lucide-react";
 import { SubpageShell } from "@/components/SubpageShell";
 import { locationHubs, collectionHubs } from "@/data/seoRoutes";
 import { completedProjects } from "@/data/completedProjects";
+import { SITE_URL } from "@/data/showroom";
 
 export const dynamicParams = false;
 
@@ -31,7 +32,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${loc.headline} | NJ Furniture`,
       description: loc.intro,
-      url: `https://njfurniture.in/locations/${loc.slug}`,
+      url: `${SITE_URL}/locations/${loc.slug}`,
     },
   };
 }
@@ -54,7 +55,7 @@ export default async function LocationDetailPage({
     provider: {
       "@type": "FurnitureStore",
       name: "NJ Furniture",
-      url: "https://njfurniture.in",
+      url: SITE_URL,
     },
     areaServed: {
       "@type": "City",

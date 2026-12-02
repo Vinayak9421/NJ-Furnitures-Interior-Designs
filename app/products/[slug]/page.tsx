@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Star, ShieldCheck, Ruler, Sparkles, ArrowRight } from "lucide-react";
 import { SubpageShell } from "@/components/SubpageShell";
 import { newArrivals, allProducts, CatalogProduct } from "@/data/furniture";
+import { SITE_URL } from "@/data/showroom";
 
 const allCatalogProducts: CatalogProduct[] = [...newArrivals, ...allProducts];
 
@@ -32,7 +33,7 @@ export async function generateMetadata({
     openGraph: {
       title: `${product.name} | NJ Furniture`,
       description: product.alt,
-      url: `https://njfurniture.in/products/${product.id}`,
+      url: `${SITE_URL}/products/${product.id}`,
       images: [
         {
           url: product.image,
@@ -72,7 +73,7 @@ export default async function ProductDetailPage({
       ratingValue: product.rating,
       reviewCount: product.reviewsCount,
     },
-    url: `https://njfurniture.in/products/${product.id}`,
+    url: `${SITE_URL}/products/${product.id}`,
   };
 
   return (

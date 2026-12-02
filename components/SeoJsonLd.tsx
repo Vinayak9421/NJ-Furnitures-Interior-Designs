@@ -1,8 +1,6 @@
 import React from "react";
 import { faqItems } from "@/data/faq";
-import { SHOWROOM_MAPS_LINK } from "@/data/showroom";
-
-const SITE_URL = "https://njfurniture.in";
+import { SHOWROOM_MAPS_LINK, SITE_URL } from "@/data/showroom";
 
 export const SeoJsonLd: React.FC = () => {
   const structuredData = {
